@@ -5,4 +5,4 @@ Télécharger [PILA.exe](https://github.com/BJRemi/pila-maj/raw/main/PILA.exe) (
 
 Sur iPad : ouvrir https://bjremi.github.io/pila-maj/ dans Safari, puis Partager, Sur l'écran d'accueil.
 
-Version actuelle : 0.7.0. Ce dépôt contient seulement l'application compilée et ses fichiers signés.
+Version actuelle : 0.7.1. Ce dépôt contient seulement l'application compilée et ses fichiers signés.
