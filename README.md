@@ -5,6 +5,6 @@ Télécharger [PILA.exe](https://github.com/BJRemi/pila-maj/raw/main/PILA.exe) (
 
 Sur iPad : ouvrir https://bjremi.github.io/pila-maj/ dans Safari, puis Partager, Sur l'écran d'accueil.
 
-Version actuelle : 0.9.0. Ce dépôt contient seulement l'application compilée et ses fichiers signés.
-
 La fusion utilise [Manifold](https://github.com/elalish/manifold), licence Apache 2.0.
+
+Version actuelle : 0.10.0. Ce dépôt contient seulement l'application compilée et ses fichiers signés.
