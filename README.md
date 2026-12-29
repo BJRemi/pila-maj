@@ -7,4 +7,4 @@ Sur iPad : ouvrir https://bjremi.github.io/pila-maj/ dans Safari, puis Partager,
 
 La fusion utilise [Manifold](https://github.com/elalish/manifold), licence Apache 2.0.
 
-Version actuelle : 0.11.0. Ce dépôt contient seulement l'application compilée et ses fichiers signés.
+Version actuelle : 0.11.1. Ce dépôt contient seulement l'application compilée et ses fichiers signés.
